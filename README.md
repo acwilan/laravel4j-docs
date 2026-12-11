@@ -11,6 +11,10 @@ npm start
 Guides live in `docs/`. Edit `sidebars.mjs` to organize them. Search indexes
 the guides during the build and serves the index from the same site.
 
+Use the [parity map](editorial/parity-map.md) to find a topic’s owner and
+planned destination. The [editorial conventions](editorial/conventions.md)
+cover URLs, example verification, and the preview and release editions.
+
 ## Build and preview
 
 ```sh
