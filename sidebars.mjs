@@ -12,6 +12,10 @@ export default {
       'migrations', 'seeding', 'factories', 'mongodb',
     ]},
     {type: 'category', label: 'Application services', items: ['cache', 'redis', 'search']},
+    {type: 'category', label: 'Background work and real-time', items: [
+      'events', 'request-context', 'queues', 'queue-workers', 'scheduling',
+      'workflows', 'concurrency', 'processes', 'broadcasting',
+    ]},
     {type: 'category', label: 'Frontend', items: ['server-rendered-views', 'inertia', 'assets']},
   ],
 };
