@@ -22,6 +22,7 @@ export default {
     {type: 'category', label: 'Commands and extensibility', items: [
       'commands', 'prompts', 'generators', 'package-extensions', 'collections', 'strings',
     ]},
+    {type: 'category', label: 'AI', items: ['ai-models', 'ai-agents', 'mcp', 'ai-development']},
     {type: 'category', label: 'Frontend', items: ['server-rendered-views', 'inertia', 'assets']},
   ],
 };

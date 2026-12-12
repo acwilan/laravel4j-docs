@@ -76,7 +76,8 @@ java -jar target/demo-web.jar
 - **API.** Request `/api/status` for `{"status":"ok"}`.
   [Template README][api]
 - **AI.** Request `/api/demo` for a prompt and a scripted reply. The fake
-  provider runs without an API key or an external model service. [Template README][ai]
+  provider runs without an API key or an external model service. See [Generate the AI starter](ai-agents.md#ai-starter) for the
+  expected response. [Template README][ai]
 
 [revision]: https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd
 [tasks]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/cli/src/main/resources/starter/README.md
