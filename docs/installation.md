@@ -1,22 +1,87 @@
+---
+slug: /installation
+---
+
 # Installation
 
-## Requirements
+**Preview · [framework commit `27ba2d7`][revision]**
 
-Use Java 25. The generated project includes the Maven wrapper. The API starter
-has no database requirement. The Tasks starter also uses Node.js 24 with npm and
-PostgreSQL 18.
+Build the launcher and Maven artifacts from the pinned checkout, then generate
+and run a JSON API. The API needs Git, JDK 25, and network access for Maven
+downloads. For frontend and database requirements, see [Starter kits](starter-kits.md).
 
-## Run the API starter
+## Build the preview launcher {#preview-launcher}
 
-Download the CLI JAR from the [framework releases](https://github.com/acwilan/laravel4j/releases)
-and replace the placeholder below with the downloaded filename.
+Run these commands in a POSIX shell. Make sure both `java -version` and
+`./mvnw -v` report Java 25. If they disagree, point `JAVA_HOME` to JDK 25
+and put that JDK’s `bin` directory first on `PATH`. On Windows, use
+`mvnw.cmd` for Maven Wrapper commands.
 
 ```sh
-java -jar laravel4j-cli-VERSION.jar new demo-api --starter api
+git clone https://github.com/acwilan/laravel4j.git
+cd laravel4j
+git checkout --detach 27ba2d7428c92ebaf3ede747622b8796b66a88dd
+java -version
+./mvnw -v
+./mvnw install
+launcher="$(pwd)/cli/target/laravel4j-cli.jar"
+cd ..
+```
+
+The install puts `0.1.0-SNAPSHOT` framework artifacts in your local Maven
+repository. Use that same Maven repository when building the generated app.
+For parallel work on other preview revisions, use a dedicated Maven repository
+and pass the same absolute `-Dmaven.repo.local` path to both builds.
+
+## Generate and run an API {#run-api}
+
+Run this from the parent directory of the framework checkout, with
+`demo-api` available as a new directory name.
+
+```sh
+java -jar "$launcher" new demo-api --starter api
 cd demo-api
 ./mvnw verify
 java -jar target/demo-api.jar
 ```
 
-Open `http://127.0.0.1:8080/api/status` to check the JSON response. On Windows,
-use `mvnw.cmd` for the Maven wrapper command.
+In a second terminal, run `curl -fsS http://127.0.0.1:8080/api/status`.
+Expect HTTP 200 with `{"status":"ok"}`. Press Ctrl+C in the server terminal
+to stop it. If port 8080 is in use, set [`HTTP_PORT`](configuration.md#http)
+and request that port instead. See the [API template README][api] for the
+generated route location.
+
+## Use published release artifacts {#tagged-release}
+
+The published path is pending. GitHub has no framework release tag or launcher
+asset, and Maven Central has no published `laravel4j-core` release metadata.
+Use the preview steps above for this edition.
+
+The [release workflow][release] publishes versioned Maven artifacts to Maven
+Central and verifies them before attaching the launcher and its SHA-256
+checksum to the matching GitHub release. Once those artifacts are available,
+download both assets from the same [GitHub release][releases], then use the
+actual tag version without its leading `v` in the commands below. The generated
+POM pins the matching framework version and Maven obtains it from Central.
+
+```sh
+version=X.Y.Z
+shasum -a 256 -c "laravel4j-cli-$version.jar.sha256"
+```
+
+Once the checksum passes, generate and run the project.
+
+```sh
+java -jar "laravel4j-cli-$version.jar" new demo-api --starter api
+cd demo-api
+./mvnw verify
+java -jar target/demo-api.jar
+```
+
+Use a fresh Maven repository to confirm that a build resolves the published dependencies. See [Upgrades](upgrades.md)
+if you already have an application.
+
+[revision]: https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd
+[api]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/cli/src/main/resources/starter/api/README.md
+[release]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/.github/workflows/release.yml
+[releases]: https://github.com/acwilan/laravel4j/releases
