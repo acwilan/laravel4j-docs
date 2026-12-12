@@ -62,3 +62,10 @@ test('links to samples and serves the Java API fixture under the site root', asy
   await api.click();
   await expect(page.getByRole('heading', {name: 'Java API fixture'})).toBeVisible();
 });
+
+test('opens the application search guide at its own route', async ({page}) => {
+  await page.goto('./');
+  await page.getByRole('link', {name: 'search indexes', exact: true}).click();
+  await expect(page).toHaveURL(/\/laravel4j-docs\/search-indexing\/$/);
+  await expect(page.getByRole('heading', {name: 'Search and indexing', exact: true})).toBeVisible();
+});

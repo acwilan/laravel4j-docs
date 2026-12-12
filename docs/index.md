@@ -32,3 +32,10 @@ Return [server-rendered views](server-rendered-views.md) or
 [Inertia pages](inertia.md) and [package frontend assets](assets.md).
 The Samples and Java API links in the navigation lead to runnable applications
 and the Java reference.
+
+## Persist and find application data
+
+Start with [database connections](database-connections.md) and
+[migrations](migrations.md), then use [typed queries](queries.md) and
+[transactions](transactions.md). Use [cache stores](cache.md) for temporary
+values and coordination, and [search indexes](search.md) for ranked results.
