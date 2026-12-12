@@ -3,6 +3,10 @@ export default {
     {type: 'category', label: 'Getting started', items: ['index', 'installation', 'starter-kits', 'upgrades']},
     {type: 'category', label: 'Application architecture', items: ['application-lifecycle', 'configuration']},
     {type: 'category', label: 'HTTP fundamentals', items: ['routing', 'middleware', 'requests', 'responses', 'validation', 'localization']},
+    {type: 'category', label: 'Security and identity', items: [
+      'sessions', 'csrf', 'session-authentication', 'authorization', 'account-recovery',
+      'email-verification', 'api-tokens', 'oauth', 'hashing', 'encryption', 'rate-limiting',
+    ]},
     {type: 'category', label: 'Frontend', items: ['server-rendered-views', 'inertia', 'assets']},
   ],
 };
