@@ -17,8 +17,8 @@ APIs and CLI commands from 1.0.0.
    the changes between the two preview commits for Java API, dependency,
    configuration, and migration changes.
 2. Update `<laravel4j.version>` in the app's `pom.xml` when moving to a new
-   version. It controls the imported framework POM and framework dependencies.
-   For a source-built preview, install the target checkout and build the app
+   version. It controls the framework dependency versions and, in Tasks, the
+   imported framework POM. For a source-built preview, install the target checkout and build the app
    with the same local Maven repository. When two commits share a snapshot
    version, use a dedicated local repository for the target to keep builds
    reproducible. For a tagged version, first confirm [the published artifacts](installation.md#tagged-release)
