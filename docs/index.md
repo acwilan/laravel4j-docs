@@ -20,7 +20,15 @@ with the [configuration guide](configuration.md). For an existing app, see
 
 ## Follow a request
 
-Learn how to [register routes](routing.md), add shared behavior through
-[middleware](middleware.md), and return [Inertia page responses](inertia.md).
-Use the Samples and Java API links in the navigation when you need a runnable
-example or a reference for public Java types.
+Start with the [application lifecycle](application-lifecycle.md) to see when
+services start and how Jetty dispatches a request. Then [register routes](routing.md),
+scope [middleware](middleware.md), read [requests](requests.md), and return
+[responses](responses.md). Apply [validation](validation.md) and
+[localization](localization.md) where you handle user input.
+
+## Render a frontend
+
+Return [server-rendered views](server-rendered-views.md) or
+[Inertia pages](inertia.md) and [package frontend assets](assets.md).
+The Samples and Java API links in the navigation lead to runnable applications
+and the Java reference.

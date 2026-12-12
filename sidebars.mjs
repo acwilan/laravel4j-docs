@@ -1,7 +1,8 @@
 export default {
   guide: [
-    {type: 'category', label: 'Getting started', items: ['index', 'installation', 'starter-kits', 'configuration', 'upgrades']},
-    {type: 'category', label: 'HTTP fundamentals', items: ['routing', 'middleware']},
-    {type: 'category', label: 'Page responses', items: ['inertia']},
+    {type: 'category', label: 'Getting started', items: ['index', 'installation', 'starter-kits', 'upgrades']},
+    {type: 'category', label: 'Application architecture', items: ['application-lifecycle', 'configuration']},
+    {type: 'category', label: 'HTTP fundamentals', items: ['routing', 'middleware', 'requests', 'responses', 'validation', 'localization']},
+    {type: 'category', label: 'Frontend', items: ['server-rendered-views', 'inertia', 'assets']},
   ],
 };
