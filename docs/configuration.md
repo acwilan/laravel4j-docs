@@ -75,8 +75,17 @@ to parse process values before its providers start. A default applies when a
 variable is absent. A required value rejects missing or blank input.
 Conversion errors name the variable and omit its supplied value. An invalid
 `DB_POOL_SIZE`, for example, stops the server during configuration. The
-[`EnvironmentTest` suite][environment-test] shows how to exercise conversion
-with a fixed map of inputs.
+[`EnvironmentTest.convertsAnOverrideToTheRequestedType`][environment-test]
+fixture supplies a port override using a fixed map.
+
+```java
+var environment = new Environment(Map.of("APP_PORT", "9000"));
+int port = environment.getOrDefault("APP_PORT", "8080", Integer::parseInt);
+```
+
+The test returns `9000`. The Tasks starter reads the process environment
+and passes settings to its [providers](application-lifecycle.md#providers)
+during startup.
 
 [revision]: https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd
 [minimal]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/cli/src/main/resources/starter/minimal/Main.java
