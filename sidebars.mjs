@@ -7,6 +7,11 @@ export default {
       'sessions', 'csrf', 'session-authentication', 'authorization', 'account-recovery',
       'email-verification', 'api-tokens', 'oauth', 'hashing', 'encryption', 'rate-limiting',
     ]},
+    {type: 'category', label: 'Database', items: [
+      'database-connections', 'transactions', 'queries', 'relationships', 'api-resources',
+      'migrations', 'seeding', 'factories', 'mongodb',
+    ]},
+    {type: 'category', label: 'Application services', items: ['cache', 'redis', 'search']},
     {type: 'category', label: 'Frontend', items: ['server-rendered-views', 'inertia', 'assets']},
   ],
 };
