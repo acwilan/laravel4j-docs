@@ -11,10 +11,16 @@ export default {
       'database-connections', 'transactions', 'queries', 'relationships', 'api-resources',
       'migrations', 'seeding', 'factories', 'mongodb',
     ]},
-    {type: 'category', label: 'Application services', items: ['cache', 'redis', 'search']},
+    {type: 'category', label: 'Application services', items: [
+      'cache', 'redis', 'search', 'storage', 'images', 'mail', 'notifications', 'http-client',
+      'ecosystem-integrations',
+    ]},
     {type: 'category', label: 'Background work and real-time', items: [
       'events', 'request-context', 'queues', 'queue-workers', 'scheduling',
       'workflows', 'concurrency', 'processes', 'broadcasting',
+    ]},
+    {type: 'category', label: 'Commands and extensibility', items: [
+      'commands', 'prompts', 'generators', 'package-extensions', 'collections', 'strings',
     ]},
     {type: 'category', label: 'Frontend', items: ['server-rendered-views', 'inertia', 'assets']},
   ],
