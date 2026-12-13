@@ -46,6 +46,8 @@ jobs:
         run: npm ci
       - name: Build the static guides
         run: npm run build
+      - name: Audit the coverage map and preview pins
+        run: python3 .github/scripts/audit-coverage.py
       - name: Check out the pinned framework revision
         uses: actions/checkout@v5
         with:

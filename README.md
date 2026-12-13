@@ -25,7 +25,18 @@ npm run serve
 After dependency installation, the build can run with outbound networking
 disabled. Publish the contents of `build/` under `/laravel4j-docs/`. The Java
 API link expects separately generated Javadoc alongside the guides at
-`/laravel4j-docs/api/`.
+`/laravel4j-docs/api/`. The build fails on broken links and anchors.
+
+## Coverage audit
+
+```sh
+python3 .github/scripts/audit-coverage.py
+```
+
+Reconciles the [parity map](editorial/parity-map.md) guide paths against the
+published guides and checks that every guide identifies the framework revision
+pinned in `framework-commit.txt`. The deploy workflow runs it on every push
+and pull request.
 
 ## Browser verification
 

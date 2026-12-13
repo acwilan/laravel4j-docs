@@ -9,6 +9,7 @@ export default {
   baseUrl,
   trailingSlash: true,
   onBrokenLinks: 'throw',
+  onBrokenAnchors: 'throw',
   staticDirectories: process.env.DOCS_API_FIXTURE ? ['static', 'tests/fixtures'] : ['static'],
   presets: [
     ['classic', {
