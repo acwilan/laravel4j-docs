@@ -4,7 +4,7 @@ slug: /upgrades
 
 # Upgrades
 
-**Preview · [framework commit `27ba2d7`][revision]**
+**Preview · [framework commit `36e3809`][revision]**
 
 Preview releases can change documented APIs. Pin the version in your app and
 keep a record of the exact framework commit for source-built previews. The
@@ -62,6 +62,6 @@ the new web and worker processes. Keep the previous JAR and exercise database
 recovery on the test copy. Switching JARs alone leaves applied migrations in
 place.
 
-[revision]: https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd
-[policy]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/docs/application-guide.md#api-stability-and-upgrades
-[assignment]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/cli/src/main/resources/starter/README.md#assign-tasks-from-an-older-installation
+[revision]: https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18
+[policy]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/docs/application-guide.md#api-stability-and-upgrades
+[assignment]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/cli/src/main/resources/starter/README.md#assign-tasks-from-an-older-installation

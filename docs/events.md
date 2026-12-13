@@ -4,7 +4,7 @@ slug: /events
 
 # Application events
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Register and dispatch listeners {#register-listeners}
 
@@ -26,4 +26,4 @@ An event bus belongs to one JVM and requires no service. Use a
 [queue](queues.md) for durable work across JVMs and [broadcasting](broadcasting.md)
 for delivery to connected browsers.
 
-[fixture]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/core/src/test/java/io/github/acwilan/laravel4j/core/EventBusTest.java
+[fixture]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/core/src/test/java/io/github/acwilan/laravel4j/core/EventBusTest.java

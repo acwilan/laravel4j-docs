@@ -4,7 +4,7 @@ slug: /logging
 
 # Application and process logs
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 Collect stdout and stderr from the web and worker JVMs in the supervisor.
 Attach the service name, instance, and deployed revision at collection time
@@ -30,4 +30,4 @@ that need restricted access.
 Use [observability](observability.md) to correlate logs with health, traffic,
 and queue behavior.
 
-[handler]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/core/src/main/java/io/github/acwilan/laravel4j/core/ErrorHandling.java
+[handler]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/core/src/main/java/io/github/acwilan/laravel4j/core/ErrorHandling.java

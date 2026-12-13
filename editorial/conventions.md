@@ -67,15 +67,17 @@ signatures and API contracts. Link to those sources from the guide.
 ## Preview and release editions
 
 **Preview · framework commit
-[`27ba2d7428c92ebaf3ede747622b8796b66a88dd`][pin]**
+[`36e38095e0b6dd4eff305f9cee8780077f360d18`][pin]**
 
 The initial edition targets this exact framework source revision. Use this
 label and commit link on the edition landing page, and expose the edition
 label throughout its guides. Source, test, and template links use that
 SHA. Preview installation builds the checkout locally because a mutable
-snapshot coordinate alone cannot identify the binaries. When advancing
-the pin, recheck affected guides, examples, and Javadoc before publishing
-the new revision together.
+snapshot coordinate alone cannot identify the binaries. The publish
+workflow reads [`framework-commit.txt`](../framework-commit.txt) to build the
+reference from the same revision. When advancing the pin, update that file,
+recheck affected guides, examples, and Javadoc, and publish the new revision
+together.
 
 Switch the default edition to **Laravel4j vX.Y.Z** after all of these
 checks pass:
@@ -98,5 +100,5 @@ The publication and launch checks are owned by
 [docs #11](https://github.com/acwilan/laravel4j-docs/issues/11) and
 [docs #12](https://github.com/acwilan/laravel4j-docs/issues/12).
 
-[pin]: https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd
-[development]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/docs/development.md
+[pin]: https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18
+[development]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/docs/development.md

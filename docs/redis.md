@@ -4,7 +4,7 @@ slug: /redis
 
 # Redis
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Configure a standalone server {#configure-redis}
 
@@ -28,4 +28,4 @@ Use `RedisCacheStore.from(environment, namespace)` for the
 [cache contract and named leases](cache.md#lock-leases). Share the
 server, logical database, and namespace between participating instances.
 
-[test]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/redis/src/test/java/io/github/acwilan/laravel4j/redis/RedisStoreTest.java
+[test]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/redis/src/test/java/io/github/acwilan/laravel4j/redis/RedisStoreTest.java

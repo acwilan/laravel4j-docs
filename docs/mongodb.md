@@ -4,7 +4,7 @@ slug: /mongodb
 
 # MongoDB
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Configure the document adapter {#configure-mongodb}
 
@@ -33,4 +33,4 @@ indexes, aggregation, or multi-document transactions through the MongoDB
 driver where needed. Flyway migrations in the Tasks starter apply to its
 relational database.
 
-[test]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/mongodb/src/test/java/io/github/acwilan/laravel4j/mongodb/MongoDocumentsTest.java
+[test]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/mongodb/src/test/java/io/github/acwilan/laravel4j/mongodb/MongoDocumentsTest.java

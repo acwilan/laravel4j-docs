@@ -4,7 +4,7 @@ slug: /server-rendered-views
 
 # Server-rendered views
 
-**Preview · [framework commit `27ba2d7`][revision]**
+**Preview · [framework commit `36e3809`][revision]**
 
 ## Render a classpath template {#render-template}
 
@@ -39,7 +39,7 @@ route. To reference a bundled stylesheet from a template, pass a
 `ViteAssets` instance to the `Views` constructor and follow the
 [asset packaging guide](assets.md#reference-assets).
 
-[revision]: https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd
+[revision]: https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18
 [greeting]: https://github.com/acwilan/laravel4j-samples/blob/29d5ee88810aa6bb693c340ab080dd6b10814229c45f5ccee475ff9711f27ce1/samples/server-rendered-html/src/main/java/example/html/GreetingApp.java
 [html]: https://github.com/acwilan/laravel4j-samples/blob/29d5ee88810aa6bb693c340ab080dd6b10814229c45f5ccee475ff9711f27ce1/samples/server-rendered-html/README.md
 [template]: https://github.com/acwilan/laravel4j-samples/blob/29d5ee88810aa6bb693c340ab080dd6b10814229c45f5ccee475ff9711f27ce1/samples/server-rendered-html/src/main/resources/views/greeting.ftlh

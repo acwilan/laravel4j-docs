@@ -4,7 +4,7 @@ slug: /hashing
 
 # Password hashing
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Store and check passwords {#store-and-check-passwords}
 
@@ -16,8 +16,8 @@ from the stored salt and compares the bytes. Treat `false` as invalid
 credentials, including when the stored value is missing or malformed.
 Clear password arrays when your application has finished using them.
 
-The [hasher tests](https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/core/src/test/java/io/github/acwilan/laravel4j/core/PasswordHasherTest.java) verify that two hashes
+The [hasher tests](https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/core/src/test/java/io/github/acwilan/laravel4j/core/PasswordHasherTest.java) verify that two hashes
 for the same password differ, the correct password matches, and an
-incorrect password or malformed hash fails. [SessionAuth](https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/core/src/main/java/io/github/acwilan/laravel4j/core/SessionAuth.java)
+incorrect password or malformed hash fails. [SessionAuth](https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/core/src/main/java/io/github/acwilan/laravel4j/core/SessionAuth.java)
 uses the hasher for registration and sign-in. Use [encryption](encryption.md)
 for values your application needs to recover in plaintext.

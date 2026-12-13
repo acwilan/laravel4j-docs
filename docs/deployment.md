@@ -4,7 +4,7 @@ slug: /deployment
 
 # Deploy a packaged application
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 Build the generated Tasks app with Java 25, Node.js 24, and npm. Use the
 [preview installation guide](installation.md) to install the matching
@@ -90,6 +90,6 @@ migrator and watch queue progress independently. The worker exposes no HTTP
 listener. See [observability](observability.md) for signals to monitor after
 cutover.
 
-[starter]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/cli/src/main/resources/starter/README.md#deploy-the-packaged-app
-[web]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/cli/src/main/resources/starter/src/main/java/example/tasks/WebProvider.java
+[starter]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/cli/src/main/resources/starter/README.md#deploy-the-packaged-app
+[web]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/cli/src/main/resources/starter/src/main/java/example/tasks/WebProvider.java
 [sample]: https://github.com/acwilan/laravel4j-samples/blob/29d5ee88810aa6bb693c340ab080dd6b10814229c45f5ccee475ff9711f27ce1/samples/background-jobs/README.md

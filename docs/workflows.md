@@ -4,7 +4,7 @@ slug: /workflows
 
 # Durable workflows
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Start a checkpointed run {#start-a-workflow}
 
@@ -41,5 +41,5 @@ the pending **job** ID with `PostgresQueue.retry` or the Tasks PostgreSQL
 attempt budget. The [PostgreSQL workflow fixture][fixture] demonstrates the
 step wiring and failure recovery.
 
-[schema]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/database/src/main/resources/io/github/acwilan/laravel4j/database/workflow/postgres.sql
-[fixture]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/database/src/test/java/io/github/acwilan/laravel4j/database/workflow/PostgresWorkflowsTest.java
+[schema]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/database/src/main/resources/io/github/acwilan/laravel4j/database/workflow/postgres.sql
+[fixture]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/database/src/test/java/io/github/acwilan/laravel4j/database/workflow/PostgresWorkflowsTest.java

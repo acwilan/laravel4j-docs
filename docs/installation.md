@@ -4,7 +4,7 @@ slug: /installation
 
 # Installation
 
-**Preview · [framework commit `27ba2d7`][revision]**
+**Preview · [framework commit `36e3809`][revision]**
 
 Build the launcher and Maven artifacts from the pinned checkout, then generate
 and run a JSON API. The API needs Git, JDK 25, and network access for Maven
@@ -20,7 +20,7 @@ and put that JDK’s `bin` directory first on `PATH`. On Windows, use
 ```sh
 git clone https://github.com/acwilan/laravel4j.git
 cd laravel4j
-git checkout --detach 27ba2d7428c92ebaf3ede747622b8796b66a88dd
+git checkout --detach 36e38095e0b6dd4eff305f9cee8780077f360d18
 java -version
 ./mvnw -v
 ./mvnw install
@@ -81,7 +81,7 @@ java -jar target/demo-api.jar
 Use a fresh Maven repository to confirm that a build resolves the published dependencies. See [Upgrades](upgrades.md)
 if you already have an application.
 
-[revision]: https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd
-[api]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/cli/src/main/resources/starter/api/README.md
-[release]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/.github/workflows/release.yml
+[revision]: https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18
+[api]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/cli/src/main/resources/starter/api/README.md
+[release]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/.github/workflows/release.yml
 [releases]: https://github.com/acwilan/laravel4j/releases

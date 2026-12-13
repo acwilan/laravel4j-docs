@@ -4,7 +4,7 @@ slug: /http-client
 
 # HTTP client
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Call a JSON service {#call-a-json-service}
 
@@ -12,7 +12,7 @@ Use `OutboundHttpClient` from `io.github.acwilan.laravel4j:laravel4j-core`. Crea
 
 Use `get` for reads or `sendJson` to serialize a Java value as a request body. Pass targets such as `messages?lang=en%20US` to resolve under the base path. A leading slash starts at the origin root. Absolute URIs, authorities, and fragments are rejected. Define endpoint paths in the gateway and encode dynamic path segments and query values.
 
-Inspect `status()` or call `throwIfFailed()` before decoding a successful body with `json(MyRecord.class)`. HTTP failures return a response; transport and JSON failures can raise `IOException`. `StatusException` retains the response for diagnosis. See `sendsConfiguredHeadersAndRoundTripsTypedJson` in [OutboundHttpClientTest](https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/core/src/test/java/io/github/acwilan/laravel4j/core/OutboundHttpClientTest.java) for the request and expected 201 response.
+Inspect `status()` or call `throwIfFailed()` before decoding a successful body with `json(MyRecord.class)`. HTTP failures return a response; transport and JSON failures can raise `IOException`. `StatusException` retains the response for diagnosis. See `sendsConfiguredHeadersAndRoundTripsTypedJson` in [OutboundHttpClientTest](https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/core/src/test/java/io/github/acwilan/laravel4j/core/OutboundHttpClientTest.java) for the request and expected 201 response.
 
 ## Bound retries and test failures {#bound-retries}
 

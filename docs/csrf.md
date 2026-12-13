@@ -4,7 +4,7 @@ slug: /csrf
 
 # CSRF protection
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Protect browser writes {#protect-browser-writes}
 
@@ -14,7 +14,7 @@ session token and sends it in the `csrfToken` prop. Read that prop from the
 current page and submit it in the `X-CSRF-Token` header alongside the
 browser session cookie. The middleware checks every method except
 `GET`, `HEAD`, and `OPTIONS` before executing the handler. Keep those
-methods free of ordinary form writes. See the [middleware implementation](https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/inertia/src/main/java/io/github/acwilan/laravel4j/inertia/Inertia.java)
+methods free of ordinary form writes. See the [middleware implementation](https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/inertia/src/main/java/io/github/acwilan/laravel4j/inertia/Inertia.java)
 and [Inertia guide](inertia.md).
 
 ## Handle a rejected submission {#handle-a-rejected-submission}

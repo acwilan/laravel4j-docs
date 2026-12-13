@@ -4,14 +4,14 @@ slug: /oauth
 
 # OAuth sign-in and linking
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Register provider routes {#register-provider-routes}
 
-Construct [OAuthSignIn](https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/core/src/main/java/io/github/acwilan/laravel4j/core/OAuthSignIn.java) with the PostgreSQL data
+Construct [OAuthSignIn](https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/core/src/main/java/io/github/acwilan/laravel4j/core/OAuthSignIn.java) with the PostgreSQL data
 source, `SessionAuth`, and a map of named providers after applying the
 [identity and API auth schemas](api-tokens.md). For GitHub, the
-[adapter](https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/core/src/main/java/io/github/acwilan/laravel4j/core/GitHubOAuthProvider.java) takes a client ID, a client secret,
+[adapter](https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/core/src/main/java/io/github/acwilan/laravel4j/core/GitHubOAuthProvider.java) takes a client ID, a client secret,
 and a callback URL from a trusted public origin. Keep the secret in your
 deployment environment. Use a fictitious URL such as
 `https://app.example.test/oauth/github/callback` when writing local
@@ -23,7 +23,7 @@ and a callback route that calls `complete`. Handle its result by
 redirecting to the appropriate page. Link the provider’s stable subject
 to a local user. An unlinked identity must be linked from an authenticated
 local session before it can sign in. See the
-[local fake provider and route fixture](https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/inertia/src/test/java/io/github/acwilan/laravel4j/inertia/PostgresApiAuthTest.java).
+[local fake provider and route fixture](https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/inertia/src/test/java/io/github/acwilan/laravel4j/inertia/PostgresApiAuthTest.java).
 
 ## Handle failed callbacks {#failed-callbacks}
 

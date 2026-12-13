@@ -4,7 +4,7 @@ slug: /search-indexing
 
 # Search and indexing
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Choose a search backend {#choose-a-backend}
 
@@ -40,7 +40,7 @@ Serialize work for each ID so a late write based on an older read cannot
 replace a newer projection. Set the worker lease above the time needed
 to load the record and perform the index operation.
 
-[schema]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/database/src/main/resources/io/github/acwilan/laravel4j/database/search/postgres.sql
-[pg]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/database/src/test/java/io/github/acwilan/laravel4j/database/search/PostgresSearchIndexTest.java
-[meili]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/database/src/test/java/io/github/acwilan/laravel4j/database/search/MeilisearchIndexTest.java
-[job]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/database/src/main/java/io/github/acwilan/laravel4j/database/search/IndexingJob.java
+[schema]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/database/src/main/resources/io/github/acwilan/laravel4j/database/search/postgres.sql
+[pg]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/database/src/test/java/io/github/acwilan/laravel4j/database/search/PostgresSearchIndexTest.java
+[meili]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/database/src/test/java/io/github/acwilan/laravel4j/database/search/MeilisearchIndexTest.java
+[job]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/database/src/main/java/io/github/acwilan/laravel4j/database/search/IndexingJob.java

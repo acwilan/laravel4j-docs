@@ -4,7 +4,7 @@ slug: /ai-agents
 
 # Conversations and agents
 
-**Preview · [framework commit `27ba2d7`][revision]**
+**Preview · [framework commit `36e3809`][revision]**
 
 Use `Agent` from `laravel4j-ai` to run a turn with a model and an explicit
 set of tools. Keep a `Conversation` per application-owned thread. It holds
@@ -91,8 +91,8 @@ per request. The starter demonstrates one turn. Use the inventory sample
 for multiple turns and MCP, and [Model providers](ai-models.md#live-provider)
 to connect a live model.
 
-[revision]: https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd
+[revision]: https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18
 [sample]: https://github.com/acwilan/laravel4j-samples/tree/29d5ee88810aa6bb693c340ab080dd6b10814229c45f5ccee475ff9711f27ce1/samples/ai-agent-mcp
 [demo]: https://github.com/acwilan/laravel4j-samples/blob/29d5ee88810aa6bb693c340ab080dd6b10814229c45f5ccee475ff9711f27ce1/samples/ai-agent-mcp/src/main/java/example/agent/InventoryDemo.java
 [test]: https://github.com/acwilan/laravel4j-samples/blob/29d5ee88810aa6bb693c340ab080dd6b10814229c45f5ccee475ff9711f27ce1/samples/ai-agent-mcp/src/test/java/example/agent/InventoryDemoTest.java
-[agent-test]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/ai/src/test/java/io/github/acwilan/laravel4j/ai/AgentTest.java
+[agent-test]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/ai/src/test/java/io/github/acwilan/laravel4j/ai/AgentTest.java
