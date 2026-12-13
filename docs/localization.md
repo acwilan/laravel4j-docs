@@ -4,7 +4,7 @@ slug: /localization
 
 # Localization
 
-**Preview · [framework commit `27ba2d7`][revision]**
+**Preview · [framework commit `36e3809`][revision]**
 
 ## Select a locale for each request {#request-locale}
 
@@ -49,5 +49,5 @@ the top-level JSON 422 message. The
 fixture checks localized field messages in both validation modes and
 the top-level message in the 422 response.
 
-[revision]: https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd
-[localization]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/core/src/test/java/io/github/acwilan/laravel4j/core/LocalizationTest.java
+[revision]: https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18
+[localization]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/core/src/test/java/io/github/acwilan/laravel4j/core/LocalizationTest.java

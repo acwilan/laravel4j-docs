@@ -4,7 +4,7 @@ slug: /inertia
 
 # Inertia
 
-**Preview · [framework commit `27ba2d7`][revision]**
+**Preview · [framework commit `36e3809`][revision]**
 
 ## Respond with a page {#respond-with-a-page}
 
@@ -54,7 +54,7 @@ instructs an Inertia GET with a stale asset version to reload using a
 409 and `X-Inertia-Location`. See [`InertiaTest`][inertiaTest] for
 partial and deferred props, error bags, and asset version handling.
 
-[revision]: https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd
+[revision]: https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18
 [reading]: https://github.com/acwilan/laravel4j-samples/blob/29d5ee88810aa6bb693c340ab080dd6b10814229c45f5ccee475ff9711f27ce1/samples/authenticated-inertia/src/main/java/example/inertia/Main.java
 [auth]: https://github.com/acwilan/laravel4j-samples/blob/29d5ee88810aa6bb693c340ab080dd6b10814229c45f5ccee475ff9711f27ce1/samples/authenticated-inertia/README.md
-[inertiaTest]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/inertia/src/test/java/io/github/acwilan/laravel4j/inertia/InertiaTest.java
+[inertiaTest]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/inertia/src/test/java/io/github/acwilan/laravel4j/inertia/InertiaTest.java

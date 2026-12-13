@@ -4,7 +4,7 @@ slug: /ai-development
 
 # Agent-assisted development
 
-**Preview · [framework commit `27ba2d7`][revision]**
+**Preview · [framework commit `36e3809`][revision]**
 
 Give your coding agent the application README, generated `AGENTS.md`, and
 the Laravel4j version in `pom.xml`. The generated instructions link to the bundled
@@ -33,5 +33,5 @@ If you connect a development client to your application's [MCP endpoint](mcp.md)
 give it an actor with access only to the tools and resources it needs. The
 endpoint exposes the capabilities your application explicitly registers.
 
-[revision]: https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd
-[generated]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/docs/ai-development.md
+[revision]: https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18
+[generated]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/docs/ai-development.md

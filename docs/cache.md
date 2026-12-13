@@ -4,7 +4,7 @@ slug: /cache
 
 # Cache and locks
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Choose a cache store {#choose-a-store}
 
@@ -43,5 +43,5 @@ remain exclusive after lease expiry. The [cache contract fixture][test]
 covers acquisition, expiration, and owner-checked release.
 
 [sample]: https://github.com/acwilan/laravel4j-samples/blob/29d5ee88810aa6bb693c340ab080dd6b10814229c45f5ccee475ff9711f27ce1/samples/application-services/README.md
-[schema]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/database/src/main/resources/io/github/acwilan/laravel4j/database/cache/postgres.sql
-[test]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/redis/src/test/java/io/github/acwilan/laravel4j/redis/CacheStoreContractTest.java
+[schema]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/database/src/main/resources/io/github/acwilan/laravel4j/database/cache/postgres.sql
+[test]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/redis/src/test/java/io/github/acwilan/laravel4j/redis/CacheStoreContractTest.java

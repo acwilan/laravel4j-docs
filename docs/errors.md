@@ -4,7 +4,7 @@ slug: /errors
 
 # HTTP error handling
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 Use route responses for expected client failures and the application error
 handler for unexpected request exceptions. The router returns HTTP 404 for
@@ -30,5 +30,5 @@ custom hooks, and fallback over HTTP.
 See [logging](logging.md) to locate the corresponding event and
 [deployment](deployment.md#probe-the-web-service) to diagnose probe failures.
 
-[handler]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/core/src/main/java/io/github/acwilan/laravel4j/core/ErrorHandling.java
-[test]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/core/src/test/java/io/github/acwilan/laravel4j/core/ApplicationTest.java
+[handler]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/core/src/main/java/io/github/acwilan/laravel4j/core/ErrorHandling.java
+[test]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/core/src/test/java/io/github/acwilan/laravel4j/core/ApplicationTest.java

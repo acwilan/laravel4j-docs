@@ -4,11 +4,11 @@ slug: /rate-limiting
 
 # Rate limiting
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Choose a quota and identity {#choose-a-quota}
 
-Construct [RateLimiter](https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/core/src/main/java/io/github/acwilan/laravel4j/core/RateLimiter.java) with a cache store and
+Construct [RateLimiter](https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/core/src/main/java/io/github/acwilan/laravel4j/core/RateLimiter.java) with a cache store and
 register its middleware around the routes to throttle. Use
 `route(policy, maxRequests, window)` for one quota shared by all requests
 using that policy and settings. Use `account(policy, maxRequests, window, accountKey)`
@@ -27,7 +27,7 @@ returns 429 before the handler, with `Retry-After` in seconds,
 request in the same window returns 429 with zero remaining. Retry in the
 next window using the response’s delay.
 
-The [cache contract fixture](https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/redis/src/test/java/io/github/acwilan/laravel4j/redis/CacheStoreContractTest.java)
+The [cache contract fixture](https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/redis/src/test/java/io/github/acwilan/laravel4j/redis/CacheStoreContractTest.java)
 exercises separate account counters and a fresh quota after a window
 boundary. Apply limits to expensive routes such as
 [sign-in](session-authentication.md) and [recovery requests](account-recovery.md)

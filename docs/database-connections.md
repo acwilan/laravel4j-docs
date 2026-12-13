@@ -4,7 +4,7 @@ slug: /database-connections
 
 # Database connections
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Configure a connection {#configure-a-connection}
 
@@ -52,7 +52,7 @@ Run the [PostgreSQL database sample][sample] for a pooled connection, Flyway
 migration, and checkout. See [transactions](transactions.md) for the scope
 of an atomic write.
 
-[database]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/database/src/main/java/io/github/acwilan/laravel4j/database/Database.java
-[registry]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/database/src/main/java/io/github/acwilan/laravel4j/database/DatabaseConnections.java
-[matrix]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/database/src/test/java/io/github/acwilan/laravel4j/database/DatabaseConnectionsTest.java
+[database]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/database/src/main/java/io/github/acwilan/laravel4j/database/Database.java
+[registry]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/database/src/main/java/io/github/acwilan/laravel4j/database/DatabaseConnections.java
+[matrix]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/database/src/test/java/io/github/acwilan/laravel4j/database/DatabaseConnectionsTest.java
 [sample]: https://github.com/acwilan/laravel4j-samples/blob/29d5ee88810aa6bb693c340ab080dd6b10814229c45f5ccee475ff9711f27ce1/samples/database/README.md

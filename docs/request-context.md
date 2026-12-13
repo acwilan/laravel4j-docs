@@ -4,7 +4,7 @@ slug: /request-context
 
 # Request context
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Carry correlation metadata {#carry-metadata}
 
@@ -29,4 +29,4 @@ This also works after restarts and retries because the ID travels with the
 job. Keep credentials, request objects, and authorization decisions out of
 the payload. A missing context value is an empty optional.
 
-[fixture]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/core/src/test/java/io/github/acwilan/laravel4j/core/ExecutionContextTest.java
+[fixture]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/core/src/test/java/io/github/acwilan/laravel4j/core/ExecutionContextTest.java

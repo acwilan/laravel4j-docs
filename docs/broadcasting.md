@@ -4,7 +4,7 @@ slug: /broadcasting
 
 # Broadcasting
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Publish events to connected browsers {#publish-events}
 
@@ -47,4 +47,4 @@ subscribers. Failed sends disconnect the socket. Reconnect and read current
 state over HTTP to recover missed changes because there is no replay or
 delivery retry.
 
-[fixture]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/core/src/test/java/io/github/acwilan/laravel4j/core/BroadcastingTest.java
+[fixture]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/core/src/test/java/io/github/acwilan/laravel4j/core/BroadcastingTest.java

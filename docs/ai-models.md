@@ -4,7 +4,7 @@ slug: /ai-models
 
 # Model providers
 
-**Preview · [framework commit `27ba2d7`][revision]**
+**Preview · [framework commit `36e3809`][revision]**
 
 Add `io.github.acwilan.laravel4j:laravel4j-ai` at your application's
 `${laravel4j.version}`. The [AI starter](ai-agents.md#ai-starter) already
@@ -48,8 +48,8 @@ MCP discovery, tool calls, and resource reads also work directly with an MCP
 client. Authentication for that endpoint is configured independently of the
 model provider.
 
-[revision]: https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd
-[contract]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/ai/src/main/java/io/github/acwilan/laravel4j/ai/ModelProvider.java
-[fake-test]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/ai/src/test/java/io/github/acwilan/laravel4j/ai/FakeModelProviderTest.java
-[openai-test]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/ai/src/test/java/io/github/acwilan/laravel4j/ai/OpenAiModelProviderTest.java
-[openai]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/ai/src/main/java/io/github/acwilan/laravel4j/ai/OpenAiModelProvider.java
+[revision]: https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18
+[contract]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/ai/src/main/java/io/github/acwilan/laravel4j/ai/ModelProvider.java
+[fake-test]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/ai/src/test/java/io/github/acwilan/laravel4j/ai/FakeModelProviderTest.java
+[openai-test]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/ai/src/test/java/io/github/acwilan/laravel4j/ai/OpenAiModelProviderTest.java
+[openai]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/ai/src/main/java/io/github/acwilan/laravel4j/ai/OpenAiModelProvider.java

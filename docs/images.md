@@ -4,13 +4,13 @@ slug: /images
 
 # Images
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Make a thumbnail from a stored image {#make-a-thumbnail}
 
 The `io.github.acwilan.laravel4j:laravel4j-storage` module includes `Images`, which uses Java Image I/O. Use `Images.read(bytes)` with validated upload bytes or `Images.read(disk, key)` to read an existing file. Decode before writing the derivative and store the PNG bytes under a server-generated key with content type `image/png`.
 
-In `fitsJpegFromStorageAndWritesPng` in [ImagesTest](https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/storage/src/test/java/io/github/acwilan/laravel4j/storage/ImagesTest.java), a 60 × 30 source JPEG becomes a 20 × 10 PNG:
+In `fitsJpegFromStorageAndWritesPng` in [ImagesTest](https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/storage/src/test/java/io/github/acwilan/laravel4j/storage/ImagesTest.java), a 60 × 30 source JPEG becomes a 20 × 10 PNG:
 
 ```java
 byte[] png = Images.read(disk, "photo.jpg").fit(20, 20).png();

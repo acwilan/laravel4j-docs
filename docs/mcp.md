@@ -4,7 +4,7 @@ slug: /mcp
 
 # MCP tools and resources
 
-**Preview · [framework commit `27ba2d7`][revision]**
+**Preview · [framework commit `36e3809`][revision]**
 
 Use the Model Context Protocol (MCP) to expose selected application operations
 and data to an MCP client. Add `io.github.acwilan.laravel4j:laravel4j-mcp` at
@@ -54,7 +54,7 @@ also checks permission on direct calls and reads. Test discovery and direct
 access with both allowed and denied actors. The endpoint tests cover those
 paths as well as schema violations and missing authentication.
 
-[revision]: https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd
-[endpoint]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/mcp/src/main/java/io/github/acwilan/laravel4j/mcp/McpEndpoint.java
-[test]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/mcp/src/test/java/io/github/acwilan/laravel4j/mcp/McpEndpointTest.java
+[revision]: https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18
+[endpoint]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/mcp/src/main/java/io/github/acwilan/laravel4j/mcp/McpEndpoint.java
+[test]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/mcp/src/test/java/io/github/acwilan/laravel4j/mcp/McpEndpointTest.java
 [demo]: https://github.com/acwilan/laravel4j-samples/blob/29d5ee88810aa6bb693c340ab080dd6b10814229c45f5ccee475ff9711f27ce1/samples/ai-agent-mcp/src/main/java/example/agent/InventoryDemo.java

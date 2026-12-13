@@ -4,11 +4,11 @@ slug: /session-authentication
 
 # Session authentication
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 ## Use the database-backed authenticator {#database-backed-authenticator}
 
-Apply the [identity schema](https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/core/src/main/resources/io/github/acwilan/laravel4j/core/session-auth.sql)
+Apply the [identity schema](https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/core/src/main/resources/io/github/acwilan/laravel4j/core/session-auth.sql)
 through your migrations and construct `SessionAuth` with the application’s
 PostgreSQL data source. Register routes explicitly and put browser form
 submissions behind [CSRF protection](csrf.md). On valid credentials
@@ -17,8 +17,8 @@ An unknown email or wrong password returns an empty result. Give both
 failures the same form response. `currentUser` checks the identity against
 the database, including its session version. Use `requireUser(guest)` on
 protected routes and supply the response for guests, such as a redirect
-to sign-in. `signOut` invalidates the session. See [SessionAuth](https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/core/src/main/java/io/github/acwilan/laravel4j/core/SessionAuth.java)
-and the [Tasks routes](https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/cli/src/main/resources/starter/src/main/java/example/tasks/AccountRoutes.java).
+to sign-in. `signOut` invalidates the session. See [SessionAuth](https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/core/src/main/java/io/github/acwilan/laravel4j/core/SessionAuth.java)
+and the [Tasks routes](https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/cli/src/main/resources/starter/src/main/java/example/tasks/AccountRoutes.java).
 
 ## Walk through a browser session {#browser-session}
 

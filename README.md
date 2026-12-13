@@ -37,3 +37,18 @@ npm run test:browser
 
 The fixture stands in for Javadoc to verify the API link against the built
 site. Run the regular build command before publishing.
+
+## Publish to GitHub Pages
+
+The [deploy workflow](.github/workflows/deploy.yml) builds the guides, checks
+out the exact framework revision recorded in
+[framework-commit.txt](framework-commit.txt), generates the aggregate Javadoc
+from that revision, and publishes `build/` with the Java reference under
+`/api/` to the default project URL
+`https://acwilan.github.io/laravel4j-docs/`. It runs on pushes to `main` and
+manual dispatches, then verifies the deployed homepage, search index, API
+index, and a deep class link.
+
+Set the repository's Pages publishing source to **GitHub Actions** for the
+deployment to run. To advance the preview pin, update `framework-commit.txt`
+and recheck the affected guides and the Javadoc links before publishing.

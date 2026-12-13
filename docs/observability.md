@@ -4,7 +4,7 @@ slug: /observability
 
 # Observe a running application
 
-**Preview · [framework commit `27ba2d7`](https://github.com/acwilan/laravel4j/commit/27ba2d7428c92ebaf3ede747622b8796b66a88dd)**
+**Preview · [framework commit `36e3809`](https://github.com/acwilan/laravel4j/commit/36e38095e0b6dd4eff305f9cee8780077f360d18)**
 
 Start with the [web probes](deployment.md#probe-the-web-service),
 [process logs](logging.md), and [queue inspection commands](queue-workers.md#operate-workers).
@@ -34,4 +34,4 @@ metric dimensions bounded. Verify telemetry in a staging environment by
 sending a known request and processing a job, then checking the signals
 under the expected service names.
 
-[integration]: https://github.com/acwilan/laravel4j/blob/27ba2d7428c92ebaf3ede747622b8796b66a88dd/docs/application-guide.md#send-metrics-and-inspect-requests
+[integration]: https://github.com/acwilan/laravel4j/blob/36e38095e0b6dd4eff305f9cee8780077f360d18/docs/application-guide.md#send-metrics-and-inspect-requests
