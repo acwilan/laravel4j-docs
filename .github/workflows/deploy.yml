@@ -99,7 +99,7 @@ jobs:
   verify:
     if: github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
-    needs: deploy
+    needs: [build, deploy]
     env:
       SITE_URL: ${{ needs.deploy.outputs.page_url }}
       SEARCH_INDEX: ${{ needs.build.outputs.search_index }}
@@ -107,13 +107,16 @@ jobs:
       - name: Verify the deployed homepage and search index
         run: |
           curl --fail --silent --show-error --retry 30 --retry-delay 10 \
-            --retry-connrefused --retry-all-errors "$SITE_URL" | grep -q 'Laravel4j'
+            --retry-connrefused --retry-all-errors "$SITE_URL" -o /tmp/home.html
+          grep -q 'Laravel4j' /tmp/home.html
           curl --fail --silent --show-error --retry 30 --retry-delay 10 \
             --retry-connrefused --retry-all-errors "${SITE_URL}${SEARCH_INDEX}" -o /dev/null
       - name: Verify the Java API index and a deep class link
         run: |
           curl --fail --silent --show-error --retry 30 --retry-delay 10 \
-            --retry-connrefused --retry-all-errors "${SITE_URL}api/" | grep -q 'Laravel4j'
+            --retry-connrefused --retry-all-errors "${SITE_URL}api/" -o /tmp/api.html
+          grep -q 'Laravel4j' /tmp/api.html
           curl --fail --silent --show-error --retry 30 --retry-delay 10 \
             --retry-connrefused --retry-all-errors \
-            "${SITE_URL}api/io/github/acwilan/laravel4j/core/Router.html" | grep -q 'Router'
+            "${SITE_URL}api/io/github/acwilan/laravel4j/core/Router.html" -o /tmp/router.html
+          grep -q 'Router' /tmp/router.html
