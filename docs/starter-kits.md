@@ -9,7 +9,9 @@ slug: /starter-kits
 Every starter requires JDK 25 and includes a Maven wrapper, README, and
 `AGENTS.md`. Use the launcher from [Installation](installation.md#preview-launcher)
 and run the generation command in the directory where you want the new project.
-Omit `--starter` to choose React.
+Omit `--starter` to choose React. For a published release, install the
+[CLI wrapper](installation.md#tagged-release) and run `laravel4j new …` in
+place of `java -jar "$launcher" new …`.
 
 | Starter | Choose it for | Additional requirements | First page or endpoint |
 | --- | --- | --- | --- |
