@@ -60,22 +60,36 @@ Use the preview steps above for this edition.
 The [release workflow][release] publishes versioned Maven artifacts to Maven
 Central and verifies them before attaching the launcher and its SHA-256
 checksum to the matching GitHub release. Once those artifacts are available,
-download both assets from the same [GitHub release][releases], then use the
-actual tag version without its leading `v` in the commands below. The generated
-POM pins the matching framework version and Maven obtains it from Central.
+install the `laravel4j` wrapper to generate apps without naming the launcher
+JAR.
+
+```sh
+# curl
+curl -fsSL https://raw.githubusercontent.com/acwilan/laravel4j/main/install.sh | sh
+
+# Homebrew
+brew install https://raw.githubusercontent.com/acwilan/laravel4j/main/homebrew/laravel4j.rb
+```
+
+The wrapper downloads the verified launcher, checks its checksum, caches it,
+and forwards the command to the JVM. Generate and run the API:
+
+```sh
+laravel4j new demo-api --starter api
+cd demo-api
+./mvnw verify
+java -jar target/demo-api.jar
+```
+
+Pin the launcher version with `LARAVEL4J_VERSION`; without it the wrapper uses
+the latest release. To download and run the launcher directly instead, retrieve
+both assets from the same [GitHub release][releases] and verify the checksum
+using the actual tag version without its leading `v`:
 
 ```sh
 version=X.Y.Z
 shasum -a 256 -c "laravel4j-cli-$version.jar.sha256"
-```
-
-Once the checksum passes, generate and run the project.
-
-```sh
 java -jar "laravel4j-cli-$version.jar" new demo-api --starter api
-cd demo-api
-./mvnw verify
-java -jar target/demo-api.jar
 ```
 
 Use a fresh Maven repository to confirm that a build resolves the published dependencies. See [Upgrades](upgrades.md)
